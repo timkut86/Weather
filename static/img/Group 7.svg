@@ -1,0 +1,5 @@
+<svg width="200" height="120" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 15C0 6.71573 6.71573 0 15 0H185C193.284 0 200 6.71573 200 15V40H0V15Z" fill="white" fill-opacity="0.1"/>
+<path d="M0 40H200V80H0V40Z" fill="white" fill-opacity="0.1"/>
+<path d="M0 80H200V105C200 113.284 193.284 120 185 120H15C6.71573 120 0 113.284 0 105V80Z" fill="white" fill-opacity="0.1"/>
+</svg>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link rel="icon" href="../static/Untitled1.png">
+</head>
+<body>
+    <div class="main" id="mm"><div class="divv"></div></div>
+    <main id="elements">
+       <div class="title">
+            <div class="button"><button onclick="window.location.href = 'https://github.com/timkut86/Weather';"><img src="../static/img/Book.svg"></button></div>
+            <div class="h1-title"><h1>Weather</h1></div>
+            <div class="button"><button><img src="../static/img/Settings.svg"></button></div>
+       </div>
+       <div class="search">
+            <input type="search" name="search" id="search" placeholder="enter your town..." value="Los Angeles">
+       </div>
+       <div class="info">
+            <div class="place">
+                <img src="../static/img/Map pin.svg">
+                <h2 id="town"></h2>
+            </div>
+            <div class="infor">
+                <div class="thwinfo">
+                    <p>Temperature: </p>
+                    <p id="t"></p>
+                </div>
+                 <div class="thwinfo">
+                    <p>Humidity: </p>
+                    <p id="h"></p>
+                </div>
+                 <div class="thwinfo">
+                    <p>Wind: </p>
+                    <p id="w"></p>
+                </div>
+            </div>
+            <div class="pin">
+                <img src="" id="wt-img">
+                <p id="wt-p"></p>
+            </div>
+       </div>
+    </main>
+    <script src="../static/script.js"></script>
+</body>
+</html>

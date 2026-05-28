@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Instrument Sans";
+}
+body{
+    background-color: white;
+    padding: 30px;
+    width: 100vw;
+    height: 100vh;
+    div.main{
+        background: url(Untitled.png);
+        background-size: cover;
+        background-position: bottom;
+        width: 100%;
+        min-height: 100%;
+        border-radius: 15px;
+    }
+}
+main{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:url(img/Rectangle\ 8.svg);
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    .title{
+        margin-top: 32px;
+        margin-bottom: 32px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        div{
+            width: 60px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            h1{
+                color: blue;
+                font-size: 32px;
+            }
+            button{
+                background: 0;
+                border: 0;
+            }
+        }
+        div:nth-child(2){
+            width: 120px;
+            margin-left: 32px;
+            margin-right: 32px;
+        }
+    }
+    .search{
+        margin-bottom: 32px;
+        width: 300px;
+        height: 30px;
+        input{
+            width: 100%;
+            height: 100%;
+            background: url(img/Rectangle\ 2.svg);
+            background-size: cover;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 30px;
+            padding-left: 12px;
+            font-size: 12px;
+        }
+    }
+    .info{
+        width: 300px;
+        height: 363px;
+        background: url(img/Rectangle\ 3.svg);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        .place{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            h2{
+                font-size: 24px;
+                margin-left: 12px;
+            }
+            margin-bottom: 32px;
+        }
+        .infor{
+            margin-bottom: 32px;
+            width: 200px;
+            height: 120px;
+            div{
+                width: 100%;
+                height: 40px;
+                border: 1px solid rgba(255, 255, 255, 0.4);
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;
+                p{
+                    font-style: bold;
+                }
+            }
+            div:nth-child(1){
+                background: url(img/Rectangle\ 5.svg);
+                border-top-left-radius: 15px;
+                border-top-right-radius: 15px;
+            }
+            div:nth-child(2){
+                background: url(img/Rectangle\ 6.svg);
+            }
+            div:nth-child(3){
+                background: url(img/Rectangle\ 7.svg);
+                border-bottom-left-radius: 15px;
+                border-bottom-right-radius: 15px;
+            }
+        }
+        .pin{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    .pin img{
+        width: 50px;
+        height: 50px;
+        margin-bottom: 16px;
+    }
+}
+#t, #h, #w, #wt-p, #town{
+    color: blue;
+    font-style: bold;
+}
